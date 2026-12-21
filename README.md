@@ -36,10 +36,10 @@ Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask
 
 Skills need a Claude plan with skills enabled (Settings → Capabilities).
 
-1. Open the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and download the zip for each skill you want (for example `innoverta-advisor.zip` and `planova.zip`). Don't unzip them.
+1. Download the zip for each skill you want from the [`dist`](dist/) folder. Don't unzip it. Start with [innoverta-advisor.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-advisor.zip). All skills: [asset-first-entrepreneur.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/asset-first-entrepreneur.zip), [assetfirst.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/assetfirst.zip), [caply.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/caply.zip), [costova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/costova.zip), [finova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/finova.zip), [innoverta-advisor.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-advisor.zip), [innoverta-save-resume.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-save-resume.zip), [market-first-graduate.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/market-first-graduate.zip), [oppnext.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/oppnext.zip), [planova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/planova.zip), [portova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/portova.zip), [value-engine.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/value-engine.zip).
 2. In Claude, open **Settings → Capabilities → Skills**, choose **Upload skill**, and upload each zip.
 
-Where your plan offers plugin uploads, you can instead upload `innoverta-guidance-plugin-0.2.1.zip` from the same release as a plugin.
+Where your plan offers plugin uploads, you can instead upload [innoverta-guidance-plugin-0.2.1.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-guidance-plugin-0.2.1.zip) as a plugin.
 
 ## Try it
 
