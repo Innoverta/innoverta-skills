@@ -40,4 +40,4 @@ ValuEngine (VE, also called Value Engine) can compare valuation approaches for a
 
 ## Evidence limits
 
-Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. No standalone API or in-chat interactive capability is supplied.
+Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. This package supplies no API or in-chat calculation. The separate ValuEngine connector, if the user has added it, calculates from approved inputs and prepares a file for Load JSON. On 2026-12-22, a file it exported was loaded in a local copy of the app with matching results.
