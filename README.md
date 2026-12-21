@@ -2,7 +2,7 @@
 
 ![Innoverta](plugins/innoverta-guidance/.claude-plugin/icon.png)
 
-Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The skills themselves do not calculate: that happens on the Innoverta websites, or through the Planova, Costova, ValuEngine or Finova connector if you have added it.
+Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The skills themselves do not calculate: that happens on the Innoverta websites, or through the Planova, Costova, ValuEngine, Finova or Caply connector if you have added it.
 
 ## What's included
 
@@ -15,7 +15,7 @@ One plugin, **innoverta-guidance**, with twelve skills:
 | oppnext | Discovering and comparing business opportunities | [OppNext](https://www.innoverta.com/oppnext/) |
 | finova | Quick or step-by-step comparison of loans, equity, revenue-based and asset-based finance, and grants | [Finova](https://www.innoverta.com/finova/) |
 | value-engine | Quick or step-by-step estimate of what an existing SME is worth | [ValuEngine](https://www.innoverta.com/ve/) |
-| caply | Cap tables, ESOP, vesting and round dilution | [Caply](https://www.innoverta.com/caply/) |
+| caply | Quick or step-by-step ownership plans: cap table, option pool, vesting and round dilution | [Caply](https://www.innoverta.com/caply/) |
 | assetfirst | Owner dependence and transition readiness | [AssetFirst](https://www.innoverta.com/assetfirst/) |
 | portova | Personal or family wealth and portfolio planning | [Portova](https://www.innoverta.com/portova/) |
 | costova | Quick or step-by-step pricing of a product or service from its costs | [Costova](https://www.innoverta.com/costova/) |
@@ -50,6 +50,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 - "Quick Costova study: what should I charge for a latte?"
 - "Quick ValuEngine valuation of my bakery."
 - "Quick Finova study: how should I fund a second branch?"
+- "Quick Caply study: how much do we keep if we raise 1 million?"
 - "I want a five-year business plan for a manufacturing company."
 - "I have AED 300,000 and want to explore business opportunities."
 - "Help me understand the assumptions behind my SME valuation."
@@ -57,7 +58,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Privacy
 
-These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. If you separately add the Planova, Costova, ValuEngine or Finova connector, the figures you approve are sent to Innoverta's calculation service only to calculate your result, and are not stored. Estimates do not guarantee funding, business success, legal compliance or a sale price.
+These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. If you separately add the Planova, Costova, ValuEngine, Finova or Caply connector, the figures you approve are sent to Innoverta's calculation service only to calculate your result, and are not stored. Estimates do not guarantee funding, business success, legal compliance or a sale price.
 
 ## License
 
