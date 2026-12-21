@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Innoverta business guidance skills for Claude, in English and Arabic.",
-    "version": "0.2.2"
+    "version": "0.2.3"
   },
   "plugins": [
     {
       "name": "innoverta-guidance",
       "source": "./plugins/innoverta-guidance",
       "description": "English/Arabic guidance for Innoverta's free business tools (Planova, OppNext, Finova, ValuEngine, Caply, AssetFirst, Portova, Costova), two frameworks, an Advisor and JSON save/resume.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "author": {
         "name": "Innoverta",
         "url": "https://www.innoverta.com/"

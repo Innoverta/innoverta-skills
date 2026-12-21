@@ -41,7 +41,7 @@ Skills need a Claude plan with skills enabled (Settings → Capabilities).
 1. Download the zip for each skill you want from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) or the [`dist`](dist/) folder. Don't unzip it. Start with [innoverta-advisor.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-advisor.zip). All skills: [asset-first-entrepreneur.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/asset-first-entrepreneur.zip), [assetfirst.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/assetfirst.zip), [caply.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/caply.zip), [costova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/costova.zip), [finova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/finova.zip), [innoverta-advisor.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-advisor.zip), [innoverta-save-resume.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-save-resume.zip), [market-first-graduate.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/market-first-graduate.zip), [oppnext.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/oppnext.zip), [planova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/planova.zip), [portova.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/portova.zip), [value-engine.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/value-engine.zip).
 2. In Claude, open **Settings → Capabilities → Skills**, choose **Upload skill**, and upload each zip.
 
-Where your plan offers plugin uploads, you can instead upload [innoverta-guidance-plugin-0.2.2.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-guidance-plugin-0.2.2.zip) as a plugin.
+Where your plan offers plugin uploads, you can instead upload [innoverta-guidance-plugin-0.2.3.zip](https://github.com/Innoverta/innoverta-skills/raw/main/dist/innoverta-guidance-plugin-0.2.3.zip) as a plugin.
 
 ## Try it
 
@@ -52,7 +52,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Privacy
 
-These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. One optional offline Python helper checks JSON files you choose. Estimates do not guarantee funding, business success, legal compliance or a sale price.
+These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. Estimates do not guarantee funding, business success, legal compliance or a sale price.
 
 ## License
 

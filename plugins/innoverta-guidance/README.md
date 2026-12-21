@@ -25,7 +25,7 @@ For Planova: download the native draft, back up your current study, use **Load J
 
 ## Data and execution
 
-This package contains guidance, supporting resources, a logo and one optional offline Python JSON helper. The helper reads chosen JSON/schema files and can write a new selected JSON draft; it has no network/browser access, external dependencies or financial calculation engine. It does not run automatically on installation. The package provides no MCP server and automatically sends no business information to Innoverta. It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
+This package contains only Markdown guidance, JSON schemas/templates and a logo. It has no scripts or executable code, no network/browser access and no financial calculation engine. The package provides no MCP server and automatically sends no business information to Innoverta. It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
 
 Explanation, user assumptions, teaching examples and attributed application results must remain distinct. Estimates do not guarantee funding, business success, legal compliance or an achievable sale price.
 
@@ -46,4 +46,4 @@ On Claude Code 2.1.275 or later you can do both in one step:
 
 Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask a business question. For the Claude app (claude.ai, desktop, mobile), download the ready-made skill zips from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and upload them in **Settings → Capabilities → Skills**. Full instructions: [github.com/Innoverta/innoverta-skills](https://github.com/Innoverta/innoverta-skills).
 
-Version 0.2.2. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.2.3. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

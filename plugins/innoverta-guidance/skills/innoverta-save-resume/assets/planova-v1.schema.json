@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Planova version-1 complete editable backup — integration compatibility profile",
-  "description": "File shape only, not calculation validation. Derived from a public blank backup and read-only format corroboration. Legacy/partial backups require review in Planova. The 1000-row limit is a helper resource limit, not an original-app claim.",
+  "description": "File shape only, not calculation validation. Derived from a public blank backup and read-only format corroboration. Legacy/partial backups require review in Planova. The 1000-row limit is a resource limit of this skill, not an original-app claim.",
   "type": "object",
   "properties": {
     "format": {
