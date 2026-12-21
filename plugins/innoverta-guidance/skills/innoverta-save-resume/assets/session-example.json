@@ -1,0 +1,37 @@
+{
+  "format": "innoverta-guidance-session",
+  "schemaVersion": 1,
+  "savedAt": "2026-11-05T00:00:00Z",
+  "title": "Example — manufacturing planning",
+  "language": "en",
+  "tool": "planova",
+  "objective": "Prepare a five-year manufacturing plan.",
+  "facts": [
+    {
+      "key": "currency",
+      "value": "AED",
+      "unit": null,
+      "period": null,
+      "status": "confirmed",
+      "source": "user-provided",
+      "note": "Illustrative conversation input, not a calculated result."
+    },
+    {
+      "key": "monthly_sales_units",
+      "value": null,
+      "unit": "units/month",
+      "period": "Year 1",
+      "status": "unknown",
+      "source": "unverified",
+      "note": "Still needed; do not substitute zero."
+    }
+  ],
+  "decisions": [],
+  "openQuestions": [
+    "What monthly sales volume is supported by your evidence?"
+  ],
+  "nextSteps": [
+    "Confirm sales volume before preparing the native model."
+  ],
+  "sharedOutputs": []
+}

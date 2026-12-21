@@ -1,0 +1,21 @@
+{
+  "name": "innoverta-guidance",
+  "displayName": "Innoverta Guidance",
+  "version": "0.2.1",
+  "description": "English/Arabic Innoverta tool guidance, Planova business-plan drafting, JSON progress save/resume and native draft preparation. Financial calculations remain on the independent websites.",
+  "author": {
+    "name": "Innoverta",
+    "email": "contact@innoverta.com",
+    "url": "https://www.innoverta.com/"
+  },
+  "homepage": "https://www.innoverta.com/",
+  "icon": "./innoverta-icon.png",
+  "keywords": [
+    "business-planning",
+    "entrepreneurship",
+    "financing",
+    "valuation",
+    "arabic",
+    "innoverta"
+  ]
+}

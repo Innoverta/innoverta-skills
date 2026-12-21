@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Innoverta guidance session version 1",
+  "type": "object",
+  "properties": {
+    "format": {
+      "type": "string",
+      "enum": [
+        "innoverta-guidance-session"
+      ]
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "savedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en",
+        "ar"
+      ]
+    },
+    "tool": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "planova",
+        "oppnext",
+        "finova",
+        "value-engine",
+        "caply",
+        "assetfirst",
+        "portova",
+        "costova",
+        "asset-first-entrepreneur",
+        "market-first-graduate",
+        null
+      ]
+    },
+    "objective": {
+      "type": "string"
+    },
+    "facts": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "period": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "assumption",
+              "unknown"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "user-provided",
+              "user-shared-tool-output",
+              "illustrative",
+              "unverified"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "value",
+          "unit",
+          "period",
+          "status",
+          "source",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "openQuestions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nextSteps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sharedOutputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tool": {
+            "type": "string",
+            "enum": [
+              "planova",
+              "oppnext",
+              "finova",
+              "value-engine",
+              "caply",
+              "assetfirst",
+              "portova",
+              "costova",
+              "asset-first-entrepreneur",
+              "market-first-graduate"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "sourceFile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "user-shared-tool-output"
+            ]
+          },
+          "independentlyVerified": {
+            "type": "boolean",
+            "enum": [
+              false
+            ]
+          }
+        },
+        "required": [
+          "tool",
+          "summary",
+          "sourceFile",
+          "source",
+          "independentlyVerified"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "savedAt",
+    "title",
+    "language",
+    "tool",
+    "objective",
+    "facts",
+    "decisions",
+    "openQuestions",
+    "nextSteps",
+    "sharedOutputs"
+  ],
+  "additionalProperties": false
+}

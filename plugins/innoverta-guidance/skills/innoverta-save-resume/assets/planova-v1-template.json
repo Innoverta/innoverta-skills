@@ -1,0 +1,263 @@
+{
+  "format": "planova-study",
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-05T13:26:14.664Z",
+  "data": {
+    "projectName": "",
+    "projectType": "",
+    "ownerName": "",
+    "preparedBy": "",
+    "date": "2026-11-05",
+    "currency": "AED",
+    "city": "",
+    "country": "",
+    "businessDesc": "",
+    "vision": "",
+    "mission": "",
+    "products": "",
+    "legalForm": "",
+    "businessSpace": 0,
+    "businessSpaceUnit": "sqm",
+    "startDate": "",
+    "targetMarket": "",
+    "marketSize": "",
+    "competitors": "",
+    "marketShare": "",
+    "pricing": "",
+    "competitive": "",
+    "geography": "",
+    "ageGroups": [],
+    "valueProposition": "",
+    "customerSegments": "",
+    "channels": "",
+    "customerRelationships": "",
+    "revenueStreams": "",
+    "keyResources": "",
+    "keyActivities": "",
+    "keyPartners": "",
+    "costStructure": "",
+    "uniqueModel": "",
+    "modelAssumptions": "",
+    "bmcNotes": "",
+    "strengths": [],
+    "weaknesses": [],
+    "opportunities": [],
+    "threats": [],
+    "so": "",
+    "wo": "",
+    "st": "",
+    "wt": "",
+    "revenueRows": [
+      {
+        "id": "template-revenueRows-1",
+        "startYear": 1,
+        "name": "",
+        "unit": "unit",
+        "price": 0,
+        "qtyM": 0,
+        "customersM": 0,
+        "growth": 10
+      }
+    ],
+    "revenueNotes": "",
+    "revenueAdjustments": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "salaryRows": [
+      {
+        "id": "template-salaryRows-1",
+        "startYear": 1,
+        "jobTitle": "",
+        "count": 1,
+        "monthlyPer": 0,
+        "growth": 0
+      }
+    ],
+    "directCostRows": [
+      {
+        "id": "template-directCostRows-1",
+        "startYear": 1,
+        "name": "",
+        "monthly": 0,
+        "growth": 5
+      }
+    ],
+    "fixedCostRows": [
+      {
+        "id": "template-fixedCostRows-1",
+        "startYear": 1,
+        "name": "",
+        "monthly": 0,
+        "growth": 3
+      }
+    ],
+    "marketingRows": [],
+    "adminExpRows": [
+      {
+        "id": "template-adminExpRows-1",
+        "startYear": 1,
+        "name": "",
+        "monthly": 0,
+        "annual": 0,
+        "growth": 3
+      }
+    ],
+    "utilityRows": [
+      {
+        "id": "template-utilityRows-1",
+        "startYear": 1,
+        "name": "",
+        "monthly": 0,
+        "growth": 3
+      }
+    ],
+    "maintenanceRows": [
+      {
+        "id": "template-maintenanceRows-1",
+        "startYear": 1,
+        "name": "",
+        "monthly": 0,
+        "growth": 3
+      }
+    ],
+    "benefitRows": [],
+    "machineryRows": [
+      {
+        "id": "template-machineryRows-1",
+        "startYear": 1,
+        "name": "",
+        "unitCost": 0,
+        "qty": 1,
+        "lifeYrs": 5
+      }
+    ],
+    "furnitureRows": [
+      {
+        "id": "template-furnitureRows-1",
+        "startYear": 1,
+        "name": "",
+        "unitCost": 0,
+        "qty": 1,
+        "lifeYrs": 10
+      }
+    ],
+    "foundingRows": [
+      {
+        "id": "template-foundingRows-1",
+        "startYear": 1,
+        "name": "Gov. Permit / Fees",
+        "amount": 0
+      }
+    ],
+    "creditSalesPct": 0,
+    "collectionDays": 0,
+    "supplierCreditPct": 0,
+    "paymentDays": 0,
+    "inventoryDays": 0,
+    "workingCapital": 0,
+    "equity": 0,
+    "loanAmount": 0,
+    "loanRate": 5,
+    "loanTermYears": 5,
+    "gracePeriod": 0,
+    "taxMode": "unconfigured",
+    "taxRate": 0,
+    "taxThreshold": 0,
+    "smallBizRevLimit": 0,
+    "taxAdjustments": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manualTax": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "manualProjectTax": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "taxLossEnabled": false,
+    "taxLossOpening": 0,
+    "taxLossMaxOffsetPct": 100,
+    "taxLossExpiryYears": 0,
+    "taxLossOpeningRemainingYears": 0,
+    "taxReliefStartYear": 1,
+    "taxReliefEndYear": 5,
+    "gratuityEnabled": false,
+    "gratuityAccruals": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gratuityPayments": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "vatEnabled": false,
+    "vatRate": 5,
+    "projectionYears": 5,
+    "taxReliefEnabled": false,
+    "discountRate": 10,
+    "revenueGrowth": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "costGrowth": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "newCustomersByYear": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "exitYear": 5,
+    "exitMethod": "ebitda",
+    "exitReceivableRate": 100,
+    "exitSetupRate": 0,
+    "exitForcedDiscount": 25,
+    "exitSaleFeePct": 2,
+    "exitSaleCosts": 0,
+    "exitTaxProvision": 0,
+    "exitScenario": "sell",
+    "exitMultiplier": 3,
+    "exitRevMult": 1,
+    "goodwillPremium": 0,
+    "exitMchRate": 50,
+    "exitFurRate": 35,
+    "exitInvValue": 0,
+    "exitInvRate": 70,
+    "exitEmployeeSettlement": 0,
+    "exitLease": 0,
+    "exitSupplier": 0,
+    "exitClosure": 5000,
+    "exitReason": "",
+    "exitSteps": ""
+  }
+}

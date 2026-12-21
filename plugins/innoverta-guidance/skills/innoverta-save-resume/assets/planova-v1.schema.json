@@ -1,0 +1,1109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Planova version-1 complete editable backup — integration compatibility profile",
+  "description": "File shape only, not calculation validation. Derived from a public blank backup and read-only format corroboration. Legacy/partial backups require review in Planova. The 1000-row limit is a helper resource limit, not an original-app claim.",
+  "type": "object",
+  "properties": {
+    "format": {
+      "type": "string",
+      "enum": [
+        "planova-study"
+      ]
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "exportedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "projectName": {
+          "type": "string"
+        },
+        "projectType": {
+          "type": "string"
+        },
+        "ownerName": {
+          "type": "string"
+        },
+        "preparedBy": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "businessDesc": {
+          "type": "string"
+        },
+        "vision": {
+          "type": "string"
+        },
+        "mission": {
+          "type": "string"
+        },
+        "products": {
+          "type": "string"
+        },
+        "legalForm": {
+          "type": "string"
+        },
+        "businessSpace": {
+          "type": "number"
+        },
+        "businessSpaceUnit": {
+          "type": "string",
+          "enum": [
+            "sqm",
+            "sqft"
+          ]
+        },
+        "startDate": {
+          "type": "string"
+        },
+        "targetMarket": {
+          "type": "string"
+        },
+        "marketSize": {
+          "type": "string"
+        },
+        "competitors": {
+          "type": "string"
+        },
+        "marketShare": {
+          "type": "string"
+        },
+        "pricing": {
+          "type": "string"
+        },
+        "competitive": {
+          "type": "string"
+        },
+        "geography": {
+          "type": "string"
+        },
+        "ageGroups": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "valueProposition": {
+          "type": "string"
+        },
+        "customerSegments": {
+          "type": "string"
+        },
+        "channels": {
+          "type": "string"
+        },
+        "customerRelationships": {
+          "type": "string"
+        },
+        "revenueStreams": {
+          "type": "string"
+        },
+        "keyResources": {
+          "type": "string"
+        },
+        "keyActivities": {
+          "type": "string"
+        },
+        "keyPartners": {
+          "type": "string"
+        },
+        "costStructure": {
+          "type": "string"
+        },
+        "uniqueModel": {
+          "type": "string"
+        },
+        "modelAssumptions": {
+          "type": "string"
+        },
+        "bmcNotes": {
+          "type": "string"
+        },
+        "strengths": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "weaknesses": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "opportunities": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "threats": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "so": {
+          "type": "string"
+        },
+        "wo": {
+          "type": "string"
+        },
+        "st": {
+          "type": "string"
+        },
+        "wt": {
+          "type": "string"
+        },
+        "revenueRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "unit": {
+                "type": "string"
+              },
+              "price": {
+                "type": "number"
+              },
+              "qtyM": {
+                "type": "number"
+              },
+              "customersM": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              },
+              "model": {
+                "type": "string",
+                "enum": [
+                  "standard",
+                  "ecommerce",
+                  "subscription"
+                ]
+              },
+              "refundPct": {
+                "type": "number"
+              },
+              "newSubscribers": {
+                "type": "number"
+              },
+              "churnPct": {
+                "type": "number"
+              },
+              "creditPct": {
+                "type": "number"
+              },
+              "collectionDays": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "unit",
+              "price",
+              "qtyM",
+              "customersM",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "revenueNotes": {
+          "type": "string"
+        },
+        "revenueAdjustments": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "salaryRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "jobTitle": {
+                "type": "string"
+              },
+              "count": {
+                "type": "number"
+              },
+              "monthlyPer": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "jobTitle",
+              "count",
+              "monthlyPer",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "directCostRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              },
+              "costBasis": {
+                "type": "string",
+                "enum": [
+                  "manual",
+                  "per_unit"
+                ]
+              },
+              "revenueRowId": {
+                "type": "string"
+              },
+              "unitCost": {
+                "type": "number"
+              },
+              "supplierCreditPct": {
+                "type": "number"
+              },
+              "paymentDays": {
+                "type": "number"
+              },
+              "inventoryDays": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "monthly",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fixedCostRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "monthly",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "marketingRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "startYear",
+              "id",
+              "name",
+              "monthly",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "adminExpRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "annual": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "monthly",
+              "annual",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "utilityRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "monthly",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "maintenanceRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "monthly": {
+                "type": "number"
+              },
+              "growth": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "monthly",
+              "growth"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "benefitRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "growth": {
+                "type": "number"
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "jobTitle": {
+                "type": "string"
+              },
+              "visaCost": {
+                "type": "number"
+              },
+              "medical": {
+                "type": "number"
+              },
+              "tickets": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "growth",
+              "startYear",
+              "id",
+              "jobTitle",
+              "visaCost",
+              "medical",
+              "tickets"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "machineryRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "unitCost": {
+                "type": "number"
+              },
+              "qty": {
+                "type": "number"
+              },
+              "lifeYrs": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "unitCost",
+              "qty",
+              "lifeYrs"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "furnitureRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "unitCost": {
+                "type": "number"
+              },
+              "qty": {
+                "type": "number"
+              },
+              "lifeYrs": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "unitCost",
+              "qty",
+              "lifeYrs"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "foundingRows": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startYear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "name": {
+                "type": "string"
+              },
+              "amount": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "id",
+              "startYear",
+              "name",
+              "amount"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "creditSalesPct": {
+          "type": "number"
+        },
+        "collectionDays": {
+          "type": "number"
+        },
+        "supplierCreditPct": {
+          "type": "number"
+        },
+        "paymentDays": {
+          "type": "number"
+        },
+        "inventoryDays": {
+          "type": "number"
+        },
+        "workingCapital": {
+          "type": "number"
+        },
+        "equity": {
+          "type": "number"
+        },
+        "loanAmount": {
+          "type": "number"
+        },
+        "loanRate": {
+          "type": "number"
+        },
+        "loanTermYears": {
+          "type": "number"
+        },
+        "gracePeriod": {
+          "type": "number"
+        },
+        "taxMode": {
+          "type": "string",
+          "enum": [
+            "unconfigured",
+            "custom",
+            "none",
+            "manual",
+            "legacy"
+          ]
+        },
+        "taxRate": {
+          "type": "number"
+        },
+        "taxThreshold": {
+          "type": "number"
+        },
+        "smallBizRevLimit": {
+          "type": "number"
+        },
+        "taxAdjustments": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "manualTax": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "manualProjectTax": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "taxLossEnabled": {
+          "type": "boolean"
+        },
+        "taxLossOpening": {
+          "type": "number"
+        },
+        "taxLossMaxOffsetPct": {
+          "type": "number"
+        },
+        "taxLossExpiryYears": {
+          "type": "number"
+        },
+        "taxLossOpeningRemainingYears": {
+          "type": "number"
+        },
+        "taxReliefStartYear": {
+          "type": "number"
+        },
+        "taxReliefEndYear": {
+          "type": "number"
+        },
+        "gratuityEnabled": {
+          "type": "boolean"
+        },
+        "gratuityAccruals": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "gratuityPayments": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "vatEnabled": {
+          "type": "boolean"
+        },
+        "vatRate": {
+          "type": "number"
+        },
+        "projectionYears": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "taxReliefEnabled": {
+          "type": "boolean"
+        },
+        "discountRate": {
+          "type": "number"
+        },
+        "revenueGrowth": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "costGrowth": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "newCustomersByYear": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "exitYear": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "exitMethod": {
+          "type": "string",
+          "enum": [
+            "ebitda",
+            "revenue",
+            "assets"
+          ]
+        },
+        "exitReceivableRate": {
+          "type": "number"
+        },
+        "exitSetupRate": {
+          "type": "number"
+        },
+        "exitForcedDiscount": {
+          "type": "number"
+        },
+        "exitSaleFeePct": {
+          "type": "number"
+        },
+        "exitSaleCosts": {
+          "type": "number"
+        },
+        "exitTaxProvision": {
+          "type": "number"
+        },
+        "exitScenario": {
+          "type": "string",
+          "enum": [
+            "sell",
+            "assets",
+            "close"
+          ]
+        },
+        "exitMultiplier": {
+          "type": "number"
+        },
+        "exitRevMult": {
+          "type": "number"
+        },
+        "goodwillPremium": {
+          "type": "number"
+        },
+        "exitMchRate": {
+          "type": "number"
+        },
+        "exitFurRate": {
+          "type": "number"
+        },
+        "exitInvValue": {
+          "type": "number"
+        },
+        "exitInvRate": {
+          "type": "number"
+        },
+        "exitEmployeeSettlement": {
+          "type": "number"
+        },
+        "exitLease": {
+          "type": "number"
+        },
+        "exitSupplier": {
+          "type": "number"
+        },
+        "exitClosure": {
+          "type": "number"
+        },
+        "exitReason": {
+          "type": "string"
+        },
+        "exitSteps": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "projectName",
+        "projectType",
+        "ownerName",
+        "preparedBy",
+        "date",
+        "currency",
+        "city",
+        "country",
+        "businessDesc",
+        "vision",
+        "mission",
+        "products",
+        "legalForm",
+        "businessSpace",
+        "businessSpaceUnit",
+        "startDate",
+        "targetMarket",
+        "marketSize",
+        "competitors",
+        "marketShare",
+        "pricing",
+        "competitive",
+        "geography",
+        "ageGroups",
+        "valueProposition",
+        "customerSegments",
+        "channels",
+        "customerRelationships",
+        "revenueStreams",
+        "keyResources",
+        "keyActivities",
+        "keyPartners",
+        "costStructure",
+        "uniqueModel",
+        "modelAssumptions",
+        "bmcNotes",
+        "strengths",
+        "weaknesses",
+        "opportunities",
+        "threats",
+        "so",
+        "wo",
+        "st",
+        "wt",
+        "revenueRows",
+        "revenueNotes",
+        "revenueAdjustments",
+        "salaryRows",
+        "directCostRows",
+        "fixedCostRows",
+        "marketingRows",
+        "adminExpRows",
+        "utilityRows",
+        "maintenanceRows",
+        "benefitRows",
+        "machineryRows",
+        "furnitureRows",
+        "foundingRows",
+        "creditSalesPct",
+        "collectionDays",
+        "supplierCreditPct",
+        "paymentDays",
+        "inventoryDays",
+        "workingCapital",
+        "equity",
+        "loanAmount",
+        "loanRate",
+        "loanTermYears",
+        "gracePeriod",
+        "taxMode",
+        "taxRate",
+        "taxThreshold",
+        "smallBizRevLimit",
+        "taxAdjustments",
+        "manualTax",
+        "manualProjectTax",
+        "taxLossEnabled",
+        "taxLossOpening",
+        "taxLossMaxOffsetPct",
+        "taxLossExpiryYears",
+        "taxLossOpeningRemainingYears",
+        "taxReliefStartYear",
+        "taxReliefEndYear",
+        "gratuityEnabled",
+        "gratuityAccruals",
+        "gratuityPayments",
+        "vatEnabled",
+        "vatRate",
+        "projectionYears",
+        "taxReliefEnabled",
+        "discountRate",
+        "revenueGrowth",
+        "costGrowth",
+        "newCustomersByYear",
+        "exitYear",
+        "exitMethod",
+        "exitReceivableRate",
+        "exitSetupRate",
+        "exitForcedDiscount",
+        "exitSaleFeePct",
+        "exitSaleCosts",
+        "exitTaxProvision",
+        "exitScenario",
+        "exitMultiplier",
+        "exitRevMult",
+        "goodwillPremium",
+        "exitMchRate",
+        "exitFurRate",
+        "exitInvValue",
+        "exitInvRate",
+        "exitEmployeeSettlement",
+        "exitLease",
+        "exitSupplier",
+        "exitClosure",
+        "exitReason",
+        "exitSteps"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "exportedAt",
+    "data"
+  ],
+  "additionalProperties": false
+}

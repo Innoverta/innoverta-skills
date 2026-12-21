@@ -1,0 +1,36 @@
+# Innoverta Guidance for Claude
+
+![Innoverta](innoverta-icon.png)
+
+Use Innoverta's independent business tools with practical English and Arabic guidance. Start with **Innoverta Advisor** to choose a tool, or ask directly about planning, opportunities, financing, valuation, ownership, capability, personal portfolios or sale-level costs. The plugin contains eight tool skills, two framework skills, the Advisor and a JSON save/resume skill (twelve skills total).
+
+Tools: Planova, OppNext, Finova, ValuEngine (Value Engine), Caply, AssetFirst, Portova and Costova. Frameworks: The Asset-First Entrepreneur and The Market-First Graduate. Official website: [Innoverta](https://www.innoverta.com/).
+
+## Use it
+
+In Claude chat, type `/` or use `+` to select an installed skill. In Claude Code, start a fresh session and try `/innoverta-guidance:innoverta-advisor` or `/innoverta-guidance:planova`. A relevant business question can also trigger a skill automatically. For example:
+
+- “I want a five-year business plan for a manufacturing company.”
+- “I have AED 300,000 and want to explore business opportunities.”
+- “Help me understand the assumptions behind my SME valuation.”
+- “أريد معرفة الأداة المناسبة لتمويل توسعة مشروعي.”
+
+For a request to prepare a business plan, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. The assistant also helps prepare inputs and guides you to the verified website workflow. You enter data and run calculations in that website. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
+
+## Save JSON and resume
+
+Ask “Save our progress as JSON” to download a `.innoverta-session.json` file, then attach it to a later conversation to continue. Ask “Prepare a Planova JSON draft” for a separate `.planova.json` file based on agreed inputs and a native backup or acknowledged blank template. Unknown information stays explicit; file-format checks are not financial calculations.
+
+For Planova: download the native draft, back up your current study, use **Load JSON**, review inputs/defaults, then **Refresh results**. Use **Save JSON** in Planova after later edits. A conversation progress file cannot be imported into Planova, and other tools’ native export compatibility is not claimed.
+
+## Data and execution
+
+This package contains guidance, supporting resources, a logo and one optional offline Python JSON helper. The helper reads chosen JSON/schema files and can write a new selected JSON draft; it has no network/browser access, external dependencies or financial calculation engine. It does not run automatically on installation. The package provides no MCP server and automatically sends no business information to Innoverta. It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
+
+Explanation, user assumptions, teaching examples and attributed application results must remain distinct. Estimates do not guarantee funding, business success, legal compliance or an achievable sale price.
+
+## Install
+
+See the [repository README](../../README.md) for install steps in Claude Code and the Claude app.
+
+Version 0.2.1. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
