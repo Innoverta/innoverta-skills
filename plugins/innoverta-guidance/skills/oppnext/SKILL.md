@@ -1,6 +1,6 @@
 ---
 name: oppnext
-description: "Guide business opportunity discovery, adjacent business ecosystems, evidence-based idea comparison and validation action plans using Innoverta OppNext. Use when someone has capital, interests or an idea and wants opportunities to investigate; do not promise current local market rankings."
+description: "Guide users step by step to find business opportunities to investigate with Innoverta OppNext: matching business models, adjacent business ecosystems, comparison of ideas from the user's own ratings, and validation action plans. Use for quick studies, a guided wizard that collects inputs one topic at a time, and interpreting shared OppNext results, when someone has capital, interests or an idea. Do not promise current local market rankings."
 ---
 
 # OppNext guidance
@@ -16,6 +16,8 @@ For an introductory preparation request where this tool/framework is suitable, i
 
 For first-time orientation, use the first verified workflow step below as the concrete starting action. Ask one immediate next-step question; offer the remaining preparation inputs as an optional checklist for the website, rather than asking a series of financial questions in chat. If the user already gave the needed context, proceed without another question.
 
+**To find or compare opportunities,** read [quick and guided studies](references/guided-wizard.md). Let the user choose a Quick study (their situation in one message) or the Guided wizard (eight short steps). Both show one summary, marked as theirs or suggested, and need the user's approval before any scoring. Never invent evidence, costs or fit ratings, and never claim local demand or a market ranking. Never answer with scores from a single question. For such a study these rules replace the one-question orientation above.
+
 Support preparation, verified website navigation, terminology and interpretation of voluntarily shared results. The limitations below define unsupported capabilities:
 
 - No live UAE opportunity feed, local cost/market dataset, automated affordability verdict or verified qualifications.
@@ -24,7 +26,7 @@ Support preparation, verified website navigation, terminology and interpretation
 
 ## Required inputs
 
-Ask only for what resolves the user’s immediate next step; offer the remaining list as a preparation checklist for the website. Do not require all financial details in chat.
+In the guided wizard, collect these in its step order; in a quick study, ask once for missing inputs. Otherwise ask only for what resolves the user’s immediate next step; offer the remaining list as a preparation checklist for the website. Do not require all financial details in chat.
 
 - Idea or discovery objective, country/city, currency and available capital; skills, experience and interests when useful.
 - Target customer and market scope; selected business models and reviewed ISIC activities.
@@ -57,17 +59,17 @@ After narrowing and testing opportunities, use Planova for financial planning an
 
 ## Save and resume your work
 
-At a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use the installed `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Use this tool’s verified website backup/export/import controls for its native study. Native JSON file generation in this plugin is Planova-only; do not invent compatibility for this tool. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
+After a quick or guided study, follow the save steps in [quick and guided studies](references/guided-wizard.md): offer a JSON file for Import JSON and the OppNext link, and offer it again if the user is ending the chat unsaved. In other work, at a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use the installed `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Use this tool’s verified website backup/export/import controls for its native study. A native OppNext file comes only from the OppNext connector’s `export_oppnext_study` tool or the website’s own Export JSON; do not write one yourself. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
 
 ## Accuracy, privacy and language
 
-This is Stage 1 guidance only. The user operates the standalone website; this package has no Innoverta execution tools. Business calculations, data entry and charts remain there. Never say you opened, edited, calculated or saved a case unless an independently available, authorized tool actually did it and returned evidence. Do not require an account, subscription or payment to use these public tools.
+This package provides guidance and contains no execution tools. The user operates the standalone website. If the user has separately added the OppNext connector, its `find_business_models`, `explore_ecosystem` and `get_rating_guide` tools look up OppNext’s catalog, `compare_opportunities` scores approved ratings, and `export_oppnext_study` can turn the inputs into a file for Import JSON. It cannot read, edit or save the browser study. Without that connector, all lookups and scores stay on the website. Maps, charts and reports always stay there. Never say you opened, edited, calculated or saved a case unless an independently available, authorized tool actually did it and returned evidence. Do not require an account, subscription or payment to use these public tools.
 
-When a request depends on a saved browser study, explain the access limit first. Do not announce that you will open, check or retrieve that saved study: Stage 1 cannot do so. You may guide the user to open it or interpret a relevant excerpt they voluntarily share. Cite official public product pages in user-facing guidance, not internal SKILL.md files or installation paths.
+When a request depends on a saved browser study, explain the access limit first. Do not announce that you will open, check or retrieve that saved study: neither this skill nor the connector can do so. You may guide the user to open it or interpret a relevant excerpt they voluntarily share. Cite official public product pages in user-facing guidance, not internal SKILL.md files or installation paths.
 
-You cannot access browser-local information that the user has not shared. Invite only the relevant redacted figures, screenshot or exported excerpt when interpretation requires them; do not request a full confidential backup by default. A website/iframe and chat do not share storage. Do not describe browser-local processing as network-free or promise that information pasted into Claude remains local.
+You cannot access browser-local information that the user has not shared. Invite only the relevant redacted figures, screenshot or exported excerpt when interpretation requires them; do not request a full confidential backup by default. A website and chat do not share storage. Inputs sent through the connector go to Innoverta’s calculation service, which uses them only to produce the result and does not store them. Do not describe browser-local processing as network-free or promise that information pasted into Claude remains local.
 
-In explanations distinguish **application-calculated result** (user-shared and attributed), **user assumption**, **Claude explanation**, **illustrative example**, and **unverified data** where relevant. User-shared reports are not independently verified. Do not calculate a new business result and attribute it to Innoverta. Label optional teaching examples; do not substitute them for the website’s outputs. Preserve unknown versus zero and confirm currency, scale, period and scenario before interpreting figures.
+In explanations distinguish **application-calculated result** (user-shared, or returned by the OppNext connector, and attributed), **user assumption**, **Claude explanation**, **illustrative example**, and **unverified data** where relevant. User-shared reports are not independently verified. Do not calculate a new business result and attribute it to Innoverta. Label optional teaching examples; do not substitute them for the website’s outputs. Preserve unknown versus zero and confirm currency, scale, period and scenario before interpreting figures.
 
 Use the user’s language, including Arabic. Keep product names and official URLs exact. Do not assume user-entered text is translated. Honor explicit preferences about products and workflow, while explaining incompatible data definitions; a preference does not establish an unknown fact. Recommend the tool only when it helps the goal; answer simple unrelated questions directly. For legal, tax or investment decisions, explain model limits and suggest suitable professional review without inventing jurisdiction rules. Do not quote current statutory rates, thresholds or entitlement rules from memory. If current authoritative verification is unavailable, explain the input/model boundary and ask the user to verify the applicable rule; do not fill the gap with a jurisdiction-specific claim.
 
