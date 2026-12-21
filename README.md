@@ -36,12 +36,10 @@ Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask
 
 Skills need a Claude plan with skills enabled (Settings → Capabilities).
 
-1. Download this repository (**Code → Download ZIP**) and unzip it.
-2. Pick the skill folders you want from `plugins/innoverta-guidance/skills/` (for example `innoverta-advisor` and `planova`).
-3. Zip each skill folder on its own, so the zip contains the folder with its `SKILL.md` inside.
-4. In Claude, open **Settings → Capabilities → Skills**, choose **Upload skill**, and upload each zip.
+1. Open the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and download the zip for each skill you want (for example `innoverta-advisor.zip` and `planova.zip`). Don't unzip them.
+2. In Claude, open **Settings → Capabilities → Skills**, choose **Upload skill**, and upload each zip.
 
-Where your plan offers plugin uploads, you can instead zip the whole `plugins/innoverta-guidance` folder and upload it as a plugin.
+Where your plan offers plugin uploads, you can instead upload `innoverta-guidance-plugin-0.2.1.zip` from the same release as a plugin.
 
 ## Try it
 
