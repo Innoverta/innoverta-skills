@@ -40,4 +40,4 @@ Costova can organize the cost of one service and model a price at your chosen ma
 
 ## Evidence limits
 
-Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. No standalone API or in-chat interactive capability is supplied.
+Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. This package supplies no API or in-chat calculation. The separate Costova connector, if the user has added it, calculates from approved inputs and prepares a file for Import. On 2026-12-22, files it exported were imported in a local copy of the app with matching results.
