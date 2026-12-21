@@ -15,7 +15,7 @@ In Claude chat, type `/` or use `+` to select an installed skill. In Claude Code
 - “Help me understand the assumptions behind my SME valuation.”
 - “أريد معرفة الأداة المناسبة لتمويل توسعة مشروعي.”
 
-For a feasibility study, choose a **Quick study** (describe your idea once and get suggested values for the gaps) or the **Guided wizard** (nine short steps). Both show a summary with suggested values marked, and wait for your approval before any calculation. Try “Quick Planova study for my café” or “دراسة سريعة في Planova لمقهى”.
+For a feasibility study, choose a **Quick study** (describe your idea once and get suggested values for the gaps) or the **Guided wizard** (nine short steps). Both show a summary with suggested values marked, and wait for your approval before any calculation. After the results, you can save the study as a JSON file and open it in Planova with **Load JSON** for editing, charts and a PDF report. Try “Quick Planova study for my café” or “دراسة سريعة في Planova لمقهى”.
 
 For a request to prepare a business plan document, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. The assistant also helps prepare inputs and guides you to the verified website workflow. You enter data and run calculations in that website, or through the Planova connector if you have added it. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
 
@@ -48,4 +48,4 @@ On Claude Code 2.1.275 or later you can do both in one step:
 
 Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask a business question. For the Claude app (claude.ai, desktop, mobile), download the ready-made skill zips from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and upload them in **Settings → Capabilities → Skills**. Full instructions: [github.com/Innoverta/innoverta-skills](https://github.com/Innoverta/innoverta-skills).
 
-Version 0.3.1. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.3.2. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

@@ -40,4 +40,4 @@ Planova is a suitable starting point for a five-year manufacturing plan. Prepare
 
 ## Evidence limits
 
-Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. This package supplies no API or in-chat calculation. The separately added Planova connector offers one projection tool; see [quick and guided studies](guided-wizard.md).
+Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. This package supplies no API or in-chat calculation. The separately added Planova connector offers a projection tool and a file export for Load JSON; see [quick and guided studies](guided-wizard.md).

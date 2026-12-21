@@ -1,7 +1,7 @@
 {
   "name": "innoverta-guidance",
   "displayName": "Innoverta Guidance",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "English/Arabic Innoverta tool guidance, quick and guided Planova studies, business-plan drafting, JSON progress save/resume and native draft preparation. This package contains no calculation engine.",
   "author": {
     "name": "Innoverta",

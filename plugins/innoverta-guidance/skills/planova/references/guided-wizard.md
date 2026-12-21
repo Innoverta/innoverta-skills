@@ -63,4 +63,18 @@ Before any calculation, show every input in one table with its unit, monthly or 
 
 ## Explain the result
 
-Plain words first: is it profitable and when, when is cash lowest, is there a funding gap, and which assumption matters most. Then NPV, IRR and payback, with their limits. Point out results that rest on suggested values. Offer to change one assumption and compare. The user's request for that change is approval for it. The connector does not save studies or open the user's browser study.
+Plain words first: is it profitable and when, when is cash lowest, is there a funding gap, and which assumption matters most. Then NPV, IRR and payback, with their limits. Point out results that rest on suggested values. Offer to change one assumption and compare. The user's request for that change is approval for it. The connector does not store studies or open the user's browser study.
+
+## Save the study and continue in Planova
+
+After explaining the result, and again if the user is ending the chat without having saved, offer both next steps in one short message:
+
+> Would you like to keep this study? I can save it as a JSON file. Open it at https://innoverta.com/planova/ with **Load JSON** to edit everything, see the charts and create a PDF report.
+
+> هل تريد الاحتفاظ بهذه الدراسة؟ يمكنني حفظها في ملف JSON. افتحه في https://innoverta.com/planova/ باستخدام **Load JSON** لتعديل كل التفاصيل وعرض الرسوم البيانية وإنشاء تقرير PDF.
+
+**When the user accepts and the connector tool `export_planova_study` is available:** send the same inputs, with `assumption_notes` listing the suggested values and anything missing. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished study can be saved too, once it has at least one product or service with a price and volume.
+
+**When it is not available:** prepare the Planova JSON draft through the `innoverta-save-resume` skill. If that is missing too, give the input sheet and the link.
+
+Then explain how to open it: go to [Planova](https://innoverta.com/planova/), choose Load JSON, select the file, then Refresh results. Loading replaces the study open in that browser, so use Save JSON there first to keep it. The file holds the inputs, not the results. Never say a file was saved unless you created it.
