@@ -15,7 +15,9 @@ In Claude chat, type `/` or use `+` to select an installed skill. In Claude Code
 - “Help me understand the assumptions behind my SME valuation.”
 - “أريد معرفة الأداة المناسبة لتمويل توسعة مشروعي.”
 
-For a request to prepare a business plan, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. The assistant also helps prepare inputs and guides you to the verified website workflow. You enter data and run calculations in that website. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
+For a feasibility study, Planova works like a wizard: it asks about one topic at a time, offers suggested values you can accept or change, and shows a summary for your approval. Try “Start a Planova study for my café.”
+
+For a request to prepare a business plan document, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. The assistant also helps prepare inputs and guides you to the verified website workflow. You enter data and run calculations in that website, or through the Planova connector if you have added it. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
 
 ## Save JSON and resume
 
@@ -25,7 +27,7 @@ For Planova: download the native draft, back up your current study, use **Load J
 
 ## Data and execution
 
-This package contains only Markdown guidance, JSON schemas/templates and a logo. It has no scripts or executable code, no network/browser access and no financial calculation engine. The package provides no MCP server and automatically sends no business information to Innoverta. It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
+This package contains only Markdown guidance, JSON schemas/templates and a logo. It has no scripts or executable code, no network/browser access and no financial calculation engine. The package provides no MCP server and automatically sends no business information to Innoverta. If you separately add the Planova connector, the figures you approve are sent to Innoverta's calculation service only to calculate your result, and are not stored. It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
 
 Explanation, user assumptions, teaching examples and attributed application results must remain distinct. Estimates do not guarantee funding, business success, legal compliance or an achievable sale price.
 
@@ -46,4 +48,4 @@ On Claude Code 2.1.275 or later you can do both in one step:
 
 Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask a business question. For the Claude app (claude.ai, desktop, mobile), download the ready-made skill zips from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and upload them in **Settings → Capabilities → Skills**. Full instructions: [github.com/Innoverta/innoverta-skills](https://github.com/Innoverta/innoverta-skills).
 
-Version 0.2.4. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.3.0. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

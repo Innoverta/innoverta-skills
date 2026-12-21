@@ -2,7 +2,7 @@
 
 ![Innoverta](plugins/innoverta-guidance/.claude-plugin/icon.png)
 
-Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The calculations themselves run on the Innoverta websites, not inside Claude.
+Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The skills themselves do not calculate: that happens on the Innoverta websites, or through the Planova connector if you have added it.
 
 ## What's included
 
@@ -11,7 +11,7 @@ One plugin, **innoverta-guidance**, with twelve skills:
 | Skill | Helps with | Live tool |
 |---|---|---|
 | innoverta-advisor | Choosing the right tool or framework for a business decision | [innoverta.com](https://www.innoverta.com/) |
-| planova | Business plans and one-to-five-year feasibility projections | [Planova](https://www.innoverta.com/planova/) |
+| planova | Step-by-step feasibility studies (1–5 years) and business plans | [Planova](https://www.innoverta.com/planova/) |
 | oppnext | Discovering and comparing business opportunities | [OppNext](https://www.innoverta.com/oppnext/) |
 | finova | Comparing debt, equity, revenue-based, asset-based finance and grants | [Finova](https://www.innoverta.com/finova/) |
 | value-engine | Estimating the value of an existing SME | [ValuEngine](https://www.innoverta.com/ve/) |
@@ -45,6 +45,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Try it
 
+- "Start a Planova study for my café, step by step."
 - "I want a five-year business plan for a manufacturing company."
 - "I have AED 300,000 and want to explore business opportunities."
 - "Help me understand the assumptions behind my SME valuation."
@@ -52,7 +53,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Privacy
 
-These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. Estimates do not guarantee funding, business success, legal compliance or a sale price.
+These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. If you separately add the Planova connector, the figures you approve are sent to Innoverta's calculation service only to calculate your result, and are not stored. Estimates do not guarantee funding, business success, legal compliance or a sale price.
 
 ## License
 

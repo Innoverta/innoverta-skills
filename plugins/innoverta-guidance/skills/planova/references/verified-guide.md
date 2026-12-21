@@ -18,7 +18,7 @@ User: I want to prepare a five-year business plan for a manufacturing company.
 
 Illustrative assistant guidance, not an application result:
 
-Planova is a suitable starting point for a five-year manufacturing plan. Prepare product prices and volumes, production costs, staff and overhead, equipment purchases, payment terms and funding assumptions. Start in Project Settings, then Revenue, Costs, Assets and Financing; use Refresh results to review profit and cash needs. Which products and production capacity are you planning? [Open Planova](https://www.innoverta.com/planova/).
+Planova is a suitable starting point for a five-year manufacturing plan. Prepare product prices and volumes, production costs, staff and overhead, equipment purchases, payment terms and funding assumptions. Start in Project Settings, then Revenue, Costs, Assets and Financing; use Refresh results to review profit and cash needs. I can guide you one step at a time. Step 1 of 9: which currency will you use, and is this a new factory or an expansion? [Open Planova](https://www.innoverta.com/planova/).
 
 ## Arabic scenario
 
@@ -26,7 +26,7 @@ Planova is a suitable starting point for a five-year manufacturing plan. Prepare
 
 مثال إرشادي من المساعد، وليس نتيجة محسوبة من التطبيق:
 
-يمكن أن تساعدك Planova في إعداد خطة لخمس سنوات. جهّز أسعار المنتجات وكميات البيع وتكاليف الإنتاج والرواتب والمعدات وشروط التحصيل والتمويل. ابدأ بقسم إعدادات المشروع (Project Settings)، وفق التسمية الظاهرة في واجهتك، ثم أدخل الإيرادات والتكاليف والأصول والتمويل في الموقع. ما المنتجات والطاقة الإنتاجية التي تخطط لها؟ [افتح الموقع](https://www.innoverta.com/planova/).
+يمكن أن تساعدك Planova في إعداد خطة لخمس سنوات. جهّز أسعار المنتجات وكميات البيع وتكاليف الإنتاج والرواتب والمعدات وشروط التحصيل والتمويل. ابدأ بقسم إعدادات المشروع (Project Settings)، وفق التسمية الظاهرة في واجهتك، ثم أدخل الإيرادات والتكاليف والأصول والتمويل في الموقع. يمكنني إرشادك خطوة بخطوة. الخطوة 1 من 9: ما العملة التي ستستخدمها، وهل المشروع جديد أم توسعة؟ [افتح الموقع](https://www.innoverta.com/planova/).
 
 ## Boundary scenarios
 
@@ -40,4 +40,4 @@ Planova is a suitable starting point for a five-year manufacturing plan. Prepare
 
 ## Evidence limits
 
-Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. No standalone API or in-chat interactive capability is supplied.
+Entry/navigation and public guidance were inspected, not every input combination, export, physical-device print flow or restored draft. Local README release notes can describe a different deployment. Prefer the visible current guide over local-only release claims. This package supplies no API or in-chat calculation. The separately added Planova connector offers one projection tool; see [the guided wizard](guided-wizard.md).
