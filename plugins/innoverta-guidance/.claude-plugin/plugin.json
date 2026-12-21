@@ -1,7 +1,7 @@
 {
   "name": "innoverta-guidance",
   "displayName": "Innoverta Guidance",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "English/Arabic Innoverta tool guidance, Planova business-plan drafting, JSON progress save/resume and native draft preparation. Financial calculations remain on the independent websites.",
   "author": {
     "name": "Innoverta",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://www.innoverta.com/",
   "repository": "https://github.com/Innoverta/innoverta-skills",
-  "icon": "./innoverta-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "business-planning",
     "entrepreneurship",
