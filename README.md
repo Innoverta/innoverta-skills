@@ -11,7 +11,7 @@ One plugin, **innoverta-guidance**, with twelve skills:
 | Skill | Helps with | Live tool |
 |---|---|---|
 | innoverta-advisor | Choosing the right tool or framework for a business decision | [innoverta.com](https://www.innoverta.com/) |
-| planova | Step-by-step feasibility studies (1–5 years) and business plans | [Planova](https://www.innoverta.com/planova/) |
+| planova | Quick or step-by-step feasibility studies (1–5 years) and business plans | [Planova](https://www.innoverta.com/planova/) |
 | oppnext | Discovering and comparing business opportunities | [OppNext](https://www.innoverta.com/oppnext/) |
 | finova | Comparing debt, equity, revenue-based, asset-based finance and grants | [Finova](https://www.innoverta.com/finova/) |
 | value-engine | Estimating the value of an existing SME | [ValuEngine](https://www.innoverta.com/ve/) |
@@ -45,7 +45,8 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Try it
 
-- "Start a Planova study for my café, step by step."
+- "Quick Planova study for a small café."
+- "Guide me through a Planova study, step by step."
 - "I want a five-year business plan for a manufacturing company."
 - "I have AED 300,000 and want to explore business opportunities."
 - "Help me understand the assumptions behind my SME valuation."

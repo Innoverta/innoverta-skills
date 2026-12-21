@@ -1,14 +1,35 @@
-# Planova guided wizard
+# Planova quick and guided studies
 
-Use for building a feasibility study or projection. Work in the user's language. The steps match the Planova connector's own interview, so the user has the same experience with or without it.
+Use for building a feasibility study or projection. Work in the user's language. Both ways match the Planova connector's own flow, so the user has the same experience with or without it.
 
-## How to run it
+## Choose the way
 
-- Never calculate, or claim a result, from a single question. Interview first.
+Never calculate, or claim a result, from a single question. First ask which way the user prefers, unless they already chose:
+
+> How would you like to build your study?
+> 1. **Quick study:** describe your idea in one message. I suggest the missing values, and you review one summary.
+> 2. **Guided wizard:** 9 short steps, one topic at a time.
+
+> كيف تفضّل إعداد دراستك؟
+> 1. **دراسة سريعة:** صف فكرتك في رسالة واحدة، وأقترح القيم الناقصة، ثم تراجع ملخصاً واحداً.
+> 2. **معالج موجّه:** 9 خطوات قصيرة، موضوع واحد في كل رسالة.
+
+If the user already gave most of the numbers, go straight to the quick study. They can switch at any time without repeating answers.
+
+## Quick study
+
+1. If the business or currency is unclear, ask that once. Do not ask anything else first.
+2. Fill every other gap with a reasonable value for that business, using the topics in the steps table below. Follow the rules for suggested values.
+3. Go to the summary. Every value is marked "yours" or "suggested", so nothing is filled in silently.
+
+## Guided wizard
+
 - One topic per message, at most three short questions, then wait. Show progress: "Step 2 of 9: Sales" («الخطوة 2 من 9: المبيعات»).
 - Do not re-ask anything already given. If the user supplies a full list at once, go straight to the summary and ask only about gaps.
 - Let the user skip a topic, go back or stop. A skipped amount is unknown, not zero: say what leaving it out does to the result.
-- Do not ask for names of people or other personal details.
+- If the user is unsure, offer one suggested value and use it only if they accept.
+
+In both ways, do not ask for names of people or other personal details.
 
 ## Steps
 
@@ -26,17 +47,17 @@ Use for building a feasibility study or projection. Work in the user's language.
 
 ## Suggested values
 
-In this wizard only, when the user does not know an amount, offer one reasonable starting value for their business, label it "suggested" («مقترح»), and use it only after they accept. Say it is a planning placeholder, not market data, and what would confirm it, such as a supplier quote. For the discount rate, suggest 10%, Planova's default. Never suggest a tax rate, tax threshold or statutory entitlement: ask the user to confirm the current rule, or leave tax out and say that profit may be overstated.
+Suggested values are allowed only in these two ways of building a study. Give one reasonable starting value for the business and label it "suggested" («مقترح»). In the guided wizard the user accepts it at that step; in the quick study they accept it by approving the summary. Say it is a planning placeholder, not market data, and what would confirm it, such as a supplier quote. For the discount rate, suggest 10%, Planova's default. Never suggest a tax rate, tax threshold or statutory entitlement: ask the user to confirm the current rule, or leave tax out and say that profit may be overstated.
 
 This exception does not apply to business-plan documents, where unknown numbers stay `[To confirm]`.
 
 ## Summary and approval
 
-After step 9, show every input in one table with its unit, monthly or annual basis, start year and source: "yours" or "suggested". List anything left out. Then ask "Shall I calculate?" and wait for a clear yes. Apply corrections and confirm the changed lines before continuing.
+Before any calculation, show every input in one table with its unit, monthly or annual basis, start year and source: "yours" («منك») or "suggested" («مقترح»). List anything left out, such as tax. Invite changes, then ask "Shall I calculate?" («هل أبدأ الحساب؟») and wait for a clear yes. Apply corrections and confirm the changed lines before continuing.
 
 ## Calculate
 
-**When a Planova connector tool named `run_feasibility_projection` is available:** call it only after that yes. Attribute the figures to the Planova connector. Mention once, before calculating, that the figures are sent to Innoverta's calculation service only to calculate the result and are not stored. If the tool returns an error, fix the input with the user; never fill in a result yourself.
+**When a Planova connector tool named `run_feasibility_projection` is available:** call it only after that yes, in both ways. Attribute the figures to the Planova connector. Mention once, before calculating, that the figures are sent to Innoverta's calculation service only to calculate the result and are not stored. If the tool returns an error, fix the input with the user; never fill in a result yourself.
 
 **When it is not available:** do not calculate. Give the approved summary as an input sheet ordered by the website's sections (Project Settings, Revenue, Costs, Assets, Financing), link [Planova](https://www.innoverta.com/planova/), and guide the user to enter it and choose Refresh results. Offer a Planova JSON draft through the `innoverta-save-resume` skill to avoid retyping.
 
