@@ -31,6 +31,19 @@ Explanation, user assumptions, teaching examples and attributed application resu
 
 ## Install
 
-See the [repository README](../../README.md) for install steps in Claude Code and the Claude app.
+In Claude Code, run:
 
-Version 0.2.1. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+```
+/plugin marketplace add Innoverta/innoverta-skills
+/plugin install innoverta-guidance@innoverta-skills
+```
+
+On Claude Code 2.1.275 or later you can do both in one step:
+
+```
+/plugin install innoverta-guidance --marketplace Innoverta/innoverta-skills
+```
+
+Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask a business question. For the Claude app (claude.ai, desktop, mobile), download the ready-made skill zips from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and upload them in **Settings → Capabilities → Skills**. Full instructions: [github.com/Innoverta/innoverta-skills](https://github.com/Innoverta/innoverta-skills).
+
+Version 0.2.2. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

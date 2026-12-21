@@ -39,7 +39,7 @@ Ask only for what resolves the user’s immediate next step; offer the remaining
 3. Use Data review to reconcile and confirm the historical figures; this records user review, not independent certification.
 4. In Assumptions, replace presets with sourced judgments. Add advanced schedules only when supported by complete inputs and rationale.
 5. Review Valuation results → Scenarios; inspect each eligible method and the enterprise-to-common-equity bridge. M&A comparison is an optional secondary-share sale comparison.
-6. Use Save JSON for an editable study, Export Excel for report data, and Reports for executive/detailed views. Print uses A4 portrait. Check the current UI before describing a direct PDF-download option.
+6. Use Save JSON for an editable study, Export Excel for report data, and Reports for executive/detailed views. In Reports, Download PDF saves a visual copy of the report pages including charts; Print uses A4 portrait.
 
 ## Expected outputs and interpretation
 

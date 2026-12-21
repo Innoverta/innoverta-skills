@@ -34,7 +34,7 @@ Ask only for what resolves the user’s immediate next step; offer the remaining
 
 1. Open the site and dismiss the non-binding welcome using Start exploring or the equivalent displayed language. Choose I have a business idea or Discover an opportunity.
 2. Enter context and review activities/preferences before shortlisting business models. Capital and location are context for research; they do not establish affordability or local demand.
-3. Explore Business ecosystem and Ecosystem comparison; inspect whether a connection is documented or a hypothesis and read its scope.
+3. Explore Business ecosystem and Compare ecosystems; inspect whether a connection is documented or a hypothesis and read its scope.
 4. Use Opportunity validation to record interviews, competitor research, costs and evidence. In Opportunity assessment, complete scoped factor ratings and explanations before comparing opportunities.
 5. Use Decisions & action plan to record a working choice, uncertainties, tests and next review. Reports and Visual Snapshot communicate the assessment.
 6. Use Save locally explicitly; JSON export/import is the editable transfer path. View report and Print / Save PDF provide reports. Never assume unsaved work was persisted.
