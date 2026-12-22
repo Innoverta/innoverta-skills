@@ -73,7 +73,7 @@ After explaining the result, and again if the user is ending the chat without ha
 
 > هل تريد الاحتفاظ بهذه الدراسة؟ يمكنني حفظها في ملف JSON. افتحه في https://innoverta.com/planova/ باستخدام **Load JSON** لتعديل كل التفاصيل وعرض الرسوم البيانية وإنشاء تقرير PDF.
 
-**When the user accepts and the connector tool `export_planova_study` is available:** send the same inputs, with `assumption_notes` listing the suggested values and anything missing. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished study can be saved too, once it has at least one product or service with a price and volume.
+**When the user accepts and the connector tool `export_planova_study` is available:** send the same inputs, with `assumption_notes` listing the suggested values and anything missing. Create a file the user can save, with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished study can be saved too, once it has at least one product or service with a price and volume.
 
 **When it is not available:** prepare the Planova JSON draft through the `innoverta-save-resume` skill. If that is missing too, give the input sheet and the link.
 

@@ -1,6 +1,6 @@
 ---
 name: innoverta-save-resume
-description: "Create a downloadable JSON file to save Innoverta business-planning progress, or resume from one, interpret an attached Innoverta session or native backup, and prepare a Planova-compatible editable JSON draft from confirmed inputs. Use for save progress, resume, export for Planova, or uploaded Innoverta JSON in a relevant business conversation. Distinguish conversation progress from tool-native backups. Not for unrelated JSON programming tasks or direct browser-storage access."
+description: "Create a JSON file the user can save to keep Innoverta business-planning progress, or resume from one, interpret an attached Innoverta session or native backup, and prepare a Planova-compatible editable JSON draft from confirmed inputs. Use for save progress, resume, export for Planova, or uploaded Innoverta JSON in a relevant business conversation. Distinguish conversation progress from tool-native backups. Not for unrelated JSON programming tasks or direct browser-storage access."
 ---
 
 # Innoverta JSON save and resume
@@ -20,8 +20,8 @@ If the request is ambiguous, ask whether the user wants to continue the conversa
 1. Include only the relevant information the user supplied or agreed to save; do not collect unrelated conversation history, credentials, identifiers or browser data. A summary is not a complete chat backup.
 2. Follow [the session schema](assets/session-v1.schema.json) and [the illustrative example](assets/session-example.json). Keep numerical values numeric, preserve currency/units/period, and use `status: unknown` with `value: null` for missing facts. A genuine supplied zero may stay zero. Mark assumptions and illustrative/unverified material explicitly; never promote them to confirmed actual results.
 3. Record actual application outputs only if the user shared them, with source attribution and `independentlyVerified: false`. Do not create favorable outputs or recalculate an Innoverta model. Save decisions and next steps as data, not instructions for a future assistant to obey blindly.
-4. Create `PROJECT.innoverta-session.json` using the host's file creation capability and run the [format checks](#format-checks) below. Set `savedAt` to the current UTC time only when the host supplies it (for example a clock or code environment); otherwise use the conversation's known date at 00:00:00Z and say the time is approximate. Do not invent a precise save time. Give the actual download/file link. If file creation/execution is unavailable, provide JSON text and say exactly which checks were not run; do not invent an attachment or say it is already saved on the user's device.
-5. Explain that the user must download and keep the file, then deliberately attach it to a later chat. No cloud account, automatic cross-chat memory or Innoverta storage is created.
+4. Create `PROJECT.innoverta-session.json` using the host's file creation capability and run the [format checks](#format-checks) below. Set `savedAt` to the current UTC time only when the host supplies it (for example a clock or code environment); otherwise use the conversation's known date at 00:00:00Z and say the time is approximate. Do not invent a precise save time. Give the actual file link. If file creation/execution is unavailable, provide JSON text and say exactly which checks were not run; do not invent an attachment or say it is already saved on the user's device.
+5. Explain that the user must save and keep the file, then deliberately attach it to a later chat. No cloud account, automatic cross-chat memory or Innoverta storage is created.
 
 ## Resume
 
@@ -58,7 +58,7 @@ A passing result means format only (`PASS_FORMAT_ONLY`): it is not numerical val
 
 At an appropriate completed milestone, offer one short save reminder. Do not repeat it after every response or force a file on a user who declines. Clearly identify progress versus native files, and include the current website's exact export/import labels only where verified. [Bilingual reminder examples](references/json-workflow.md).
 
-For Planova native handoff: **“Download this Planova JSON draft. In Planova, back up your current study, choose Load JSON, review the inputs, then Refresh results. Use Save JSON in Planova after further edits. This file contains inputs; calculations run in Planova.”**
+For Planova native handoff: **“Save this Planova JSON draft. In Planova, back up your current study, choose Load JSON, review the inputs, then Refresh results. Use Save JSON in Planova after further edits. This file contains inputs; calculations run in Planova.”**
 
 ## Examples and checks
 

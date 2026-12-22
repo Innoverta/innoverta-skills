@@ -72,7 +72,7 @@ After explaining the result, and again if the user is ending the chat without ha
 
 > هل تريد الاحتفاظ بهذا التقييم؟ يمكنني حفظه في ملف JSON. افتحه في https://innoverta.com/ve/ باستخدام **تحميل JSON** (Load JSON) لتعديل كل المدخلات وعرض الرسوم البيانية وإنشاء تقرير PDF.
 
-**When the user accepts and the connector tool `export_valuengine_study` is available:** send the same inputs, and list the suggested ones in `suggested_values`, so ValuEngine shows them in its assumption notes. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished valuation can be saved too, once it has two years of revenue.
+**When the user accepts and the connector tool `export_valuengine_study` is available:** send the same inputs, and list the suggested ones in `suggested_values`, so ValuEngine shows them in its assumption notes. Create a file the user can save, with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished valuation can be saved too, once it has two years of revenue.
 
 **When it is not available:** do not write a ValuEngine file yourself. Give the input sheet and the link.
 

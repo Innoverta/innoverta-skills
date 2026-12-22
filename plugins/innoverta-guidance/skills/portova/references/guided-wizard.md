@@ -107,7 +107,7 @@ After explaining the result, and again if the user is ending the chat without ha
 
 > هل تريد الاحتفاظ بهذه الخطة؟ يمكنني حفظها في ملف JSON. افتحه في https://innoverta.com/portova/ باستخدام **استيراد نسخة احتياطية** (Import backup) لتعديل كل المدخلات وحفظ مراجعات الاستثمار وإنشاء تقرير PDF.
 
-**When the user accepts and the connector tool `export_portova_plan` is available:** send the same inputs. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished plan can be saved too. The file does not mark which values were suggested, so remind the user which ones were.
+**When the user accepts and the connector tool `export_portova_plan` is available:** send the same inputs. Create a file the user can save, with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished plan can be saved too. The file does not mark which values were suggested, so remind the user which ones were.
 
 **When it is not available:** do not write a Portova file yourself. Give the input sheet and the link.
 

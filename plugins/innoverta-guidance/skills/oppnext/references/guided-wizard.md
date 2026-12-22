@@ -93,7 +93,7 @@ After explaining the result, and again if the user is ending the chat without ha
 
 > هل تريد الاحتفاظ بهذه الدراسة؟ يمكنني حفظها في ملف JSON. افتحه في https://www.innoverta.com/oppnext/ باستخدام **استيراد JSON** (Import JSON) لتعديل كل المدخلات ورؤية الخرائط والرسوم وإنشاء تقرير PDF.
 
-**When the user accepts and the connector tool `export_oppnext_study` is available:** send the same inputs. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished study can be saved too. Suggested ratings keep a "[Suggested]" («[مقترح]») mark in their reason.
+**When the user accepts and the connector tool `export_oppnext_study` is available:** send the same inputs. Create a file the user can save, with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. An unfinished study can be saved too. Suggested ratings keep a "[Suggested]" («[مقترح]») mark in their reason.
 
 **When it is not available:** do not write an OppNext file yourself. Give the input sheet and the link.
 

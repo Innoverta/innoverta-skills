@@ -71,7 +71,7 @@ After explaining the result, and again if the user is ending the chat without ha
 
 > هل تريد الاحتفاظ بهذه الدراسة؟ يمكنني حفظها في ملف JSON. افتحه في https://innoverta.com/costova/ باستخدام **استيراد** (Import) لتعديل كل التكاليف وإنشاء تقرير PDF.
 
-**When the user accepts and the connector tool `export_costova_study` is available:** send the same inputs. Create a downloadable file with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. The file does not mark suggested values, so list them in your message. An unfinished study can be saved too, once it has at least one cost.
+**When the user accepts and the connector tool `export_costova_study` is available:** send the same inputs. Create a file the user can save, with the returned name and exactly the returned contents. Do not retype, reformat or shorten them. If files cannot be created, show the contents in a code block for the user to save as a `.json` file. The file does not mark suggested values, so list them in your message. An unfinished study can be saved too, once it has at least one cost.
 
 **When it is not available:** do not write a Costova file yourself. Give the input sheet and the link.
 
