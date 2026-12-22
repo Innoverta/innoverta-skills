@@ -1,6 +1,6 @@
 ---
 name: innoverta-save-resume
-description: "Save or resume Innoverta business-guidance progress as JSON, interpret an attached Innoverta session or native backup, and prepare a Planova-compatible editable JSON draft from confirmed inputs. Use for save progress, resume, export for Planova, or uploaded Innoverta JSON in a relevant business conversation. Distinguish conversation progress from tool-native backups. Not for unrelated JSON programming tasks or direct browser-storage access."
+description: "Create a downloadable JSON file to save Innoverta business-planning progress, or resume from one, interpret an attached Innoverta session or native backup, and prepare a Planova-compatible editable JSON draft from confirmed inputs. Use for save progress, resume, export for Planova, or uploaded Innoverta JSON in a relevant business conversation. Distinguish conversation progress from tool-native backups. Not for unrelated JSON programming tasks or direct browser-storage access."
 ---
 
 # Innoverta JSON save and resume

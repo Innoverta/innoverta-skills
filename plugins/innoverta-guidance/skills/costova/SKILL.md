@@ -1,6 +1,6 @@
 ---
 name: costova
-description: "Guide users step by step through pricing a concrete product or service in Innoverta Costova, from per-sale costs, fees and target margin. Use for quick studies with suggested values, a guided wizard that collects costs one topic at a time, and interpreting shared Costova results; exclude standalone definitions of margin versus markup and requests that explicitly exclude tool recommendations."
+description: "Guide users step by step through pricing a concrete product or service in Innoverta Costova, from per-sale costs, fees and target margin. Use for quick studies with suggested values, a guided wizard that collects costs one topic at a time, and interpreting shared Costova results; exclude standalone definitions of margin versus markup and requests that explicitly exclude tool recommendations. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the price, and creates a Costova study file."
 ---
 
 # Costova guidance

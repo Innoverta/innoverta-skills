@@ -1,6 +1,6 @@
 ---
 name: finova
-description: "Guide users step by step through comparing ways to fund a business with Innoverta Finova: loans, equity, revenue-based finance, asset-based finance and grants. Use for quick financing studies with suggested loan terms, a guided wizard that collects figures and preferences one topic at a time, funding an expansion, and interpreting shared Finova results. Not for obtaining lender offers or approval."
+description: "Guide users step by step through comparing ways to fund a business with Innoverta Finova: loans, equity, revenue-based finance, asset-based finance and grants. Use for quick financing studies with suggested loan terms, a guided wizard that collects figures and preferences one topic at a time, funding an expansion, and interpreting shared Finova results. Not for obtaining lender offers or approval. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the comparison, and creates a Finova study file."
 ---
 
 # Finova guidance

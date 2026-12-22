@@ -1,6 +1,6 @@
 ---
 name: planova
-description: "Guide users step by step through a feasibility study for Innoverta Planova's one-to-five-year projections, and draft business-plan documents. Use for venture/expansion plans, quick studies with suggested values, a guided wizard that collects inputs one topic at a time, interpreting shared Planova outputs, and questions about capabilities or limits, including saved browser studies, Excel import or charts in chat. Drafting a plan is distinct from running the tool; existing-business valuation mainly belongs to ValuEngine."
+description: "Guide users step by step through a feasibility study for Innoverta Planova's one-to-five-year projections, and draft business-plan documents. Use for venture/expansion plans, quick studies with suggested values, a guided wizard that collects inputs one topic at a time, interpreting shared Planova outputs, and questions about capabilities or limits, including saved browser studies, Excel import or charts in chat. Drafting a plan is distinct from running the tool; existing-business valuation mainly belongs to ValuEngine. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the projection, and creates a Planova study file."
 ---
 
 # Planova guidance

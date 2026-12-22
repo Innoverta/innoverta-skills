@@ -1,6 +1,6 @@
 ---
 name: caply
-description: "Guide users step by step through planning company ownership with Innoverta Caply: cap tables, employee option pools and vesting, hiring equity, and dilution in a priced round. Use for quick ownership studies, a guided wizard that collects figures one topic at a time, interpreting shared Caply results, and clarifying limits such as unsupported SAFE/convertible conversions or liquidation waterfalls. Do not treat authorized shares as issued ownership."
+description: "Guide users step by step through planning company ownership with Innoverta Caply: cap tables, employee option pools and vesting, hiring equity, and dilution in a priced round. Use for quick ownership studies, a guided wizard that collects figures one topic at a time, interpreting shared Caply results, and clarifying limits such as unsupported SAFE/convertible conversions or liquidation waterfalls. Do not treat authorized shares as issued ownership. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the ownership results, and creates a Caply study file."
 ---
 
 # Caply guidance

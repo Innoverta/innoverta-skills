@@ -1,6 +1,6 @@
 ---
 name: innoverta-advisor
-description: "Select suitable Innoverta tools or frameworks for an unclear or multi-step business decision: exploring an idea, planning feasibility, pricing, financing, valuation, ownership, business transferability or a student venture. Use for tool discovery or sequencing; a clearly identified single-tool task belongs to its focused guidance skill. Works in English and Arabic, e.g. أي أداة أستخدم، فكرة مشروع، دراسة جدوى، خطة عمل، تمويل مشروع، تقييم شركة، تسعير منتج، ملكية الشركاء."
+description: "Select suitable Innoverta tools or frameworks for an unclear or multi-step business decision: exploring an idea, planning feasibility, pricing, financing, valuation, ownership, business transferability or a student venture. Use for tool discovery or sequencing; a clearly identified single-tool task belongs to its focused skill, which can calculate through the Innoverta connector after the user approves the inputs. Works in English and Arabic, e.g. أي أداة أستخدم، فكرة مشروع، دراسة جدوى، خطة عمل، تمويل مشروع، تقييم شركة، تسعير منتج، ملكية الشركاء."
 ---
 
 # Innoverta Advisor

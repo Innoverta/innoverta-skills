@@ -1,6 +1,6 @@
 ---
 name: oppnext
-description: "Guide users step by step to find business opportunities to investigate with Innoverta OppNext: matching business models, adjacent business ecosystems, comparison of ideas from the user's own ratings, and validation action plans. Use for quick studies, a guided wizard that collects inputs one topic at a time, and interpreting shared OppNext results, when someone has capital, interests or an idea. Do not promise current local market rankings."
+description: "Guide users step by step to find business opportunities to investigate with Innoverta OppNext: matching business models, adjacent business ecosystems, comparison of ideas from the user's own ratings, and validation action plans. Use for quick studies, a guided wizard that collects inputs one topic at a time, and interpreting shared OppNext results, when someone has capital, interests or an idea. Do not promise current local market rankings. With the plugin's Innoverta connector, looks up business models and connected businesses, and after the user approves a summary of the ratings, sends them to Innoverta's calculation service, returns the scores, and creates an OppNext study file."
 ---
 
 # OppNext guidance

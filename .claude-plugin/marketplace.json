@@ -6,15 +6,15 @@
     "url": "https://www.innoverta.com/"
   },
   "metadata": {
-    "description": "Innoverta business guidance skills for Claude, in English and Arabic.",
-    "version": "0.10.3"
+    "description": "Innoverta business planning for Claude, in English and Arabic: guidance, calculations through the Innoverta connector after you approve your figures, and study files for Innoverta's web tools.",
+    "version": "0.10.4"
   },
   "plugins": [
     {
       "name": "innoverta-guidance",
       "source": "./plugins/innoverta-guidance",
-      "description": "English/Arabic guidance and the Innoverta connector for seven free business tools (OppNext, Costova, Planova, Finova, ValuEngine, Caply, Portova), plus AssetFirst, two frameworks, an Advisor and JSON save/resume.",
-      "version": "0.10.3",
+      "description": "English and Arabic business planning with seven Innoverta tools: OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova. After you approve a summary of your figures, Claude sends them to Innoverta's calculation service (mcp.innoverta.com), shows the results and creates a study file to download and open in the matching web tool. It also drafts business-plan documents, saves and resumes progress as JSON files, and guides AssetFirst and two frameworks.",
+      "version": "0.10.4",
       "author": {
         "name": "Innoverta by Rashed Sawaqed",
         "url": "https://www.innoverta.com/"

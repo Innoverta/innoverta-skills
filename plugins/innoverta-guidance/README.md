@@ -2,7 +2,16 @@
 
 ![Innoverta](.claude-plugin/icon.png)
 
-Use Innoverta's independent business tools with practical English and Arabic guidance. Start with **Innoverta Advisor** to choose a tool, or ask directly about planning, opportunities, financing, valuation, ownership, capability, personal portfolios or sale-level costs. The plugin contains eight tool skills, two framework skills, the Advisor and a JSON save/resume skill (twelve skills total).
+Plan a business with Innoverta's seven tools inside Claude, in English or Arabic. Claude helps you choose a tool, collects your figures, and, after you approve a summary, sends them to Innoverta's calculation service to calculate your study. It then creates a study file you can download and open in the matching Innoverta web tool. Start with **Innoverta Advisor**, or ask directly about planning, opportunities, financing, valuation, ownership, capability, personal wealth or pricing. The plugin contains eight tool skills, two framework skills, the Advisor and a JSON save/resume skill (twelve skills in total).
+
+## What this plugin does
+
+- **Asks and suggests:** asks for your figures in a quick study or a step-by-step wizard, and marks any value it suggests.
+- **Sends:** after you approve a summary, sends those figures to Innoverta's calculation service at mcp.innoverta.com, run by Innoverta on Cloudflare. That covers OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova. Nothing is sent before you approve. Innoverta does not store or log what it receives. Some lookups, such as business models, cost templates and starting assumptions, are fetched from the same service without your figures.
+- **Calculates:** prices, projections, financing comparisons, valuations, ownership, wealth-plan checks and opportunity scores.
+- **Creates files** for you to download: a study file for each tool, a progress file to resume later, a Planova draft, and business-plan documents.
+- **Reads** files you attach, such as a saved progress file or a tool backup.
+- **Does not** change or delete anything outside your conversation, spend money, place trades, create accounts, read your browser's saved studies, or run code on your computer. AssetFirst and the two frameworks send nothing.
 
 Tools: Planova, OppNext, Finova, ValuEngine (Value Engine), Caply, AssetFirst, Portova and Costova. Frameworks: The Asset-First Entrepreneur and The Market-First Graduate. Official website: [Innoverta](https://www.innoverta.com/).
 
@@ -29,7 +38,7 @@ To check a personal or family wealth plan, Portova offers a **Quick plan** or a 
 
 To find and compare business ideas, OppNext offers a **Quick study** or a **Guided wizard** (eight short steps). It covers business models to investigate, connected businesses, your own ratings and the tests to run next. Suggested values are marked, and nothing is scored before you approve the summary. It holds no local demand or cost data and does not rank local markets. Open the saved JSON file in OppNext with **Import JSON**. Try “Quick OppNext study for coffee and repairs in Amman” or “دراسة سريعة في OppNext لأفكار مشاريع”.
 
-For a request to prepare a business plan document, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. The assistant also helps prepare inputs and guides you to the verified website workflow. With the included Innoverta connector, Claude calculates OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova studies in chat after you approve the inputs; you can also enter data and run calculations on the website. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
+For a request to prepare a business plan document, the assistant drafts an editable document using the host’s available Docs/artifact capability, with an honest file/in-chat fallback if unavailable. Missing information remains marked for confirmation. It asks follow-up questions after a useful draft rather than forcing an interview. Claude also helps prepare inputs and can guide you through the same steps on the website. With the included Innoverta connector, Claude calculates OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova studies in chat after you approve the inputs; you can also enter data and run calculations on the website. You can share selected results for explanation. Navigation evidence dates from November 3, 2026; ask about a changed screen instead of assuming a missing menu exists.
 
 ## Save JSON and resume
 
@@ -39,7 +48,7 @@ For Planova: download the native draft, back up your current study, use **Load J
 
 ## Data and execution
 
-This plugin contains Markdown guidance, JSON schemas/templates, a logo and one remote MCP connector: **Innoverta** at `https://mcp.innoverta.com/mcp` (no sign-in). It has no scripts or local executable code. The connector's tools only calculate or prepare files; they read nothing from your device or browser. When you approve a summary, Claude sends only those inputs to Innoverta's calculation service, hosted on Cloudflare, which does not store or log them, and returns the result. Nothing is sent before you approve. Leave out personal details such as names. Privacy policy: [innoverta.com/support/#privacy](https://innoverta.com/support/#privacy). Setup help: [innoverta.com/connect](https://innoverta.com/connect/). It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
+This plugin contains Markdown guidance, JSON schemas/templates, a logo and one remote MCP connector: **Innoverta** at `https://mcp.innoverta.com/mcp` (no sign-in). It has no scripts or local executable code. The connector's tools receive the figures Claude sends, calculate, and return results and study files. They read nothing from your device or browser. When you approve a summary, Claude sends only those inputs to Innoverta's calculation service, hosted on Cloudflare, which does not store or log them, and returns the result. Nothing is sent before you approve. Leave out personal details such as names. Privacy policy: [innoverta.com/support/#privacy](https://innoverta.com/support/#privacy). Setup help: [innoverta.com/connect](https://innoverta.com/connect/). It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
 
 Explanation, user assumptions, teaching examples and attributed application results must remain distinct. Estimates do not guarantee funding, business success, legal compliance or an achievable sale price.
 
@@ -47,4 +56,4 @@ Explanation, user assumptions, teaching examples and attributed application resu
 
 Add it from the Claude directory. Other ways to get it are described on the [Innoverta skills page on GitHub](https://github.com/Innoverta/innoverta-skills).
 
-Version 0.10.3. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.10.4. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

@@ -1,6 +1,6 @@
 ---
 name: portova
-description: "Guide users step by step through a personal or family wealth plan with Innoverta Portova: monthly money, emergency cash, goal funding, concentration, risk answers, and how one proposed investment fits the plan. Use for quick plans, a guided wizard that collects figures one topic at a time, and interpreting shared Portova results. Do not provide trade execution, live prices, buy or sell recommendations, or guaranteed investment suitability."
+description: "Guide users step by step through a personal or family wealth plan with Innoverta Portova: monthly money, emergency cash, goal funding, concentration, risk answers, and how one proposed investment fits the plan. Use for quick plans, a guided wizard that collects figures one topic at a time, and interpreting shared Portova results. Do not provide trade execution, live prices, buy or sell recommendations, or guaranteed investment suitability. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the plan checks, and creates a Portova backup file."
 ---
 
 # Portova guidance

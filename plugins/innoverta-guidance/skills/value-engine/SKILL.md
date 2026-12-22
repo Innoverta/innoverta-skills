@@ -1,6 +1,6 @@
 ---
 name: value-engine
-description: "Guide users step by step through estimating an existing SME’s business value with Innoverta ValuEngine, also called VE or Value Engine. Use for quick valuations with suggested assumptions, a guided wizard that collects past figures and assumptions one topic at a time, and interpreting shared DCF, earnings-multiple or book-equity results. Use Caply for primary fundraising dilution and AssetFirst for business readiness."
+description: "Guide users step by step through estimating an existing SME’s business value with Innoverta ValuEngine, also called VE or Value Engine. Use for quick valuations with suggested assumptions, a guided wizard that collects past figures and assumptions one topic at a time, and interpreting shared DCF, earnings-multiple or book-equity results. Use Caply for primary fundraising dilution and AssetFirst for business readiness. With the plugin's Innoverta connector, after the user approves a summary of the inputs, sends those figures to Innoverta's calculation service, returns the valuation, and creates a ValuEngine study file."
 ---
 
 # ValuEngine (VE) guidance
