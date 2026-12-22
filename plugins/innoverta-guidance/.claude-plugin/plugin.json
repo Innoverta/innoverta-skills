@@ -1,10 +1,10 @@
 {
   "name": "innoverta-guidance",
   "displayName": "Innoverta Guidance",
-  "version": "0.9.0",
-  "description": "English/Arabic Innoverta tool guidance, quick and guided Planova, Costova, ValuEngine, Finova, Caply, Portova and OppNext studies, business-plan drafting, JSON progress save/resume and native draft preparation. This package contains no calculation engine.",
+  "version": "0.10.0",
+  "description": "English/Arabic guidance plus the Innoverta connector: quick or guided studies that calculate in chat for OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova after you approve the inputs, with files to open in each web tool. Also business-plan drafting, frameworks and JSON save/resume.",
   "author": {
-    "name": "Innoverta",
+    "name": "Innoverta by Rashed Sawaqed",
     "email": "contact@innoverta.com",
     "url": "https://www.innoverta.com/"
   },

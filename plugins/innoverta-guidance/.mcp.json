@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "innoverta": {
+      "type": "http",
+      "url": "https://mcp.innoverta.com/mcp"
+    }
+  }
+}

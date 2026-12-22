@@ -2,11 +2,11 @@
 
 ![Innoverta](plugins/innoverta-guidance/.claude-plugin/icon.png)
 
-Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The skills themselves do not calculate: that happens on the Innoverta websites, or through the Planova, Costova, ValuEngine, Finova, Caply, Portova or OppNext connector if you have added it.
+Practical English and Arabic business guidance for Claude, built around Innoverta's free web tools. Ask Claude about a business plan, an opportunity, financing, valuation, ownership or pricing, and it will help you prepare your inputs and guide you through the right Innoverta tool. The plugin includes the Innoverta connector, so Claude can run quick or step-by-step OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova studies right in the chat after you approve the inputs. Afterwards you can save a file and open it in the matching web tool.
 
 ## What's included
 
-One plugin, **innoverta-guidance**, with twelve skills:
+One plugin, **innoverta-guidance**, with the **Innoverta** connector (`https://mcp.innoverta.com/mcp`, no sign-in) and twelve skills:
 
 | Skill | Helps with | Live tool |
 |---|---|---|
@@ -60,7 +60,7 @@ Where your plan offers plugin uploads, you can instead upload [innoverta-guidanc
 
 ## Privacy
 
-These skills are instructions only. They include no server, send nothing to Innoverta, and don't read your browser storage. If you separately add the Planova, Costova, ValuEngine, Finova, Caply, Portova or OppNext connector, the figures you approve are sent to Innoverta's calculation service only to calculate your result, and are not stored. Estimates do not guarantee funding, business success, legal compliance or a sale price.
+The plugin includes one remote connector, Innoverta (`https://mcp.innoverta.com/mcp`, no sign-in). When you approve a study summary, Claude sends only those inputs to Innoverta's calculation service, hosted on Cloudflare, which does not store or log them. Nothing is sent before you approve, and nothing is read from your browser storage. Leave out personal details such as names. Privacy policy: [innoverta.com/support/#privacy](https://innoverta.com/support/#privacy). You can also add the connector on its own: [innoverta.com/connect](https://innoverta.com/connect/). Estimates do not guarantee funding, business success, legal compliance or a sale price.
 
 ## License
 

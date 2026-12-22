@@ -38,7 +38,7 @@ At a useful completed milestone, offer a brief JSON save reminder once. For conv
 
 ## Accuracy, privacy and language
 
-This is Stage 1 guidance only. The user operates the standalone website; this package has no Innoverta execution tools. Business calculations, data entry and charts remain there. Never say you opened, edited, calculated or saved a case unless an independently available, authorized tool actually did it and returned evidence. Do not require an account, subscription or payment to use these public tools.
+This plugin includes the Innoverta connector, which can calculate OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova studies in chat after the user approves a summary of the inputs; hand those to the focused skill, which starts with `get_study_guide`. AssetFirst and the two frameworks have no connector tools: their calculations, data entry and charts remain on the website. Never say you opened, edited, calculated or saved a case unless an independently available, authorized tool actually did it and returned evidence. Do not require an account, subscription or payment to use these public tools.
 
 When a request depends on a saved browser study, explain the access limit first. Do not announce that you will open, check or retrieve that saved study: Stage 1 cannot do so. You may guide the user to open it or interpret a relevant excerpt they voluntarily share. Cite official public product pages in user-facing guidance, not internal SKILL.md files or installation paths.
 
