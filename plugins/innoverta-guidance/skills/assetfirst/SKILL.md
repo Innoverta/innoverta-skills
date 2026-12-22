@@ -55,7 +55,7 @@ AFE is the strategic framework; AssetFirst is a separate diagnostic. ValuEngine 
 
 ## Save and resume your work
 
-At a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use the installed `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Use this tool’s verified website backup/export/import controls for its native study. Native JSON file generation in this plugin is Planova-only; do not invent compatibility for this tool. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
+At a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use this plugin's `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Use this tool’s verified website backup/export/import controls for its native study. Native JSON file generation in this plugin is Planova-only; do not invent compatibility for this tool. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
 
 ## Accuracy, privacy and language
 

@@ -8,7 +8,7 @@ Tools: Planova, OppNext, Finova, ValuEngine (Value Engine), Caply, AssetFirst, P
 
 ## Use it
 
-In Claude chat, type `/` or use `+` to select an installed skill. In Claude Code, start a fresh session and try `/innoverta-guidance:innoverta-advisor` or `/innoverta-guidance:planova`. A relevant business question can also trigger a skill automatically. For example:
+Ask a business question in your own words, and Claude picks the relevant skill. You can also choose a skill by name, such as Innoverta Advisor or Planova. For example:
 
 - “I want a five-year business plan for a manufacturing company.”
 - “I have AED 300,000 and want to explore business opportunities.”
@@ -39,25 +39,12 @@ For Planova: download the native draft, back up your current study, use **Load J
 
 ## Data and execution
 
-This plugin contains Markdown guidance, JSON schemas/templates, a logo and one remote MCP connector: **Innoverta** at `https://mcp.innoverta.com/mcp` (no sign-in, declared in `.mcp.json`). It has no scripts or local executable code. The connector's tools only calculate or prepare files; they read nothing from your device or browser. When you approve a summary, Claude sends only those inputs to Innoverta's calculation service, hosted on Cloudflare, which does not store or log them, and returns the result. Nothing is sent before you approve. Leave out personal details such as names. Privacy policy: [innoverta.com/support/#privacy](https://innoverta.com/support/#privacy). Setup help: [innoverta.com/connect](https://innoverta.com/connect/). It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
+This plugin contains Markdown guidance, JSON schemas/templates, a logo and one remote MCP connector: **Innoverta** at `https://mcp.innoverta.com/mcp` (no sign-in). It has no scripts or local executable code. The connector's tools only calculate or prepare files; they read nothing from your device or browser. When you approve a summary, Claude sends only those inputs to Innoverta's calculation service, hosted on Cloudflare, which does not store or log them, and returns the result. Nothing is sent before you approve. Leave out personal details such as names. Privacy policy: [innoverta.com/support/#privacy](https://innoverta.com/support/#privacy). Setup help: [innoverta.com/connect](https://innoverta.com/connect/). It does not retrieve studies from browser storage or operate the financial models inside Claude. Claude handles information you choose to share under your Claude account's terms and settings. Visiting the external websites has their own privacy behavior; browser-side business processing does not mean network-free operation. Public Innoverta tools require no account or payment; Claude plugin access depends on your Claude plan and organization settings.
 
 Explanation, user assumptions, teaching examples and attributed application results must remain distinct. Estimates do not guarantee funding, business success, legal compliance or an achievable sale price.
 
-## Install
+## Get the plugin
 
-In Claude Code, run:
+Add it from the Claude directory. Other ways to get it are described on the [Innoverta skills page on GitHub](https://github.com/Innoverta/innoverta-skills).
 
-```
-/plugin marketplace add Innoverta/innoverta-skills
-/plugin install innoverta-guidance@innoverta-skills
-```
-
-On Claude Code 2.1.275 or later you can do both in one step:
-
-```
-/plugin install innoverta-guidance --marketplace Innoverta/innoverta-skills
-```
-
-Start a new session and try `/innoverta-guidance:innoverta-advisor`, or just ask a business question. For the Claude app (claude.ai, desktop, mobile), download the ready-made skill zips from the [latest release](https://github.com/Innoverta/innoverta-skills/releases/latest) and upload them in **Settings → Capabilities → Skills**. Full instructions: [github.com/Innoverta/innoverta-skills](https://github.com/Innoverta/innoverta-skills).
-
-Version 0.10.2. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.10.3. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).

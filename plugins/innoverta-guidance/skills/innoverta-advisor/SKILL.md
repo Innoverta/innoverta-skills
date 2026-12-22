@@ -25,7 +25,7 @@ Use the stated objective and business stage first. Ask one focused clarification
 OppNext helps browse and filter a selective model catalog and record evidence; do not imply that budget/location generate proven new opportunities or current local market rankings.
 
 2. For a multi-step goal, propose a short ordered path. Each handoff is manual: confirm currency, period, definitions and assumptions before reusing figures. No tool automatically reads another’s browser data.
-3. Supply the official URL and the first verified step. Load the focused skill if available, or use the verified table/reference without inventing deeper navigation. Do not require another skill to be installed to finish routing.
+3. Supply the official URL and the first verified step. Load the focused skill if available, or use the verified table/reference without inventing deeper navigation.
 4. Offer an input checklist and let the user work in the website. When results are shared, attribute the source and explain them with the focused guide.
 
 ## Expected outputs and interpretation
@@ -34,7 +34,7 @@ A recommendation with reason, a small input checklist, a verified URL/first step
 
 ## Save and resume your work
 
-At a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use the installed `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Do not imply that a framework supports native JSON import. Refer to the focused tool’s verified export/import controls only when appropriate. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
+At a useful completed milestone, offer a brief JSON save reminder once. For conversation progress, use this plugin's `innoverta-save-resume` skill when available; the user downloads the progress file and attaches it to a later Claude chat. A progress file is not a native tool backup. Do not claim automatic saving or browser access. Do not imply that a framework supports native JSON import. Refer to the focused tool’s verified export/import controls only when appropriate. If the save/resume skill or file creation is unavailable, explain the limitation and offer the verified website backup steps or plainly labeled progress text; do not claim an attachment exists. Use the user’s language, including Arabic. Do not repeat the reminder after every message.
 
 ## Accuracy, privacy and language
 

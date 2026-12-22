@@ -1,7 +1,7 @@
 {
   "name": "innoverta-guidance",
   "displayName": "Innoverta Guidance",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "description": "English/Arabic guidance plus the Innoverta connector: quick or guided studies that calculate in chat for OppNext, Costova, Planova, Finova, ValuEngine, Caply and Portova after you approve the inputs, with files to open in each web tool. Also business-plan drafting, frameworks and JSON save/resume.",
   "author": {
     "name": "Innoverta by Rashed Sawaqed",
