@@ -10,6 +10,7 @@
   },
   "homepage": "https://www.innoverta.com/",
   "repository": "https://github.com/Innoverta/innoverta-skills",
+  "privacyPolicyUrl": "https://innoverta.com/support/#privacy",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "business-planning",
