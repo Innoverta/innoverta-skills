@@ -31,4 +31,4 @@ Results are planning estimates, not financial, legal or tax advice.
 
 ## License and contact
 
-Version 0.10.5. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
+Version 0.10.6. Use is governed by the bundled [LICENSE](LICENSE). Contact: [contact@innoverta.com](mailto:contact@innoverta.com).
